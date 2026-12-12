@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "id": "A",
+      "question": "Four parcels shipped and one returned. How many remained delivered?",
+      "expected": 3
+    },
+    {
+      "id": "B",
+      "question": "Two parcels per crate, three crates. How many parcels?",
+      "expected": 6
+    },
+    {
+      "id": "C",
+      "question": "One delivery cancelled out of one. How many remain?",
+      "expected": 0
+    }
+  ],
+  "baseline": [
+    {
+      "id": "A",
+      "answer": 4
+    },
+    {
+      "id": "B",
+      "answer": 6
+    },
+    {
+      "id": "C",
+      "answer": 0
+    }
+  ],
+  "candidate": [
+    {
+      "id": "C",
+      "answer": 0
+    },
+    {
+      "id": "B",
+      "answer": 5
+    },
+    {
+      "id": "A",
+      "answer": 3
+    }
+  ]
+}

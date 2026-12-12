@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 302" width="900" height="302" role="img">
+<title>Comparison of baseline and candidate answers</title>
+<rect width="900" height="302" rx="12" fill="#091117"/>
+<g font-family="Consolas,monospace" font-size="21">
+<text x="30" y="40" font-size="19" fill="#60f5c5">ANSWER REPLAY   /   exact-int-v1</text>
+<text x="720" y="40" font-size="21" fill="#ffad68">BLOCKED</text>
+<text x="30" y="87" font-size="21" fill="#aec0cc">CASE</text>
+<text x="236" y="87" font-size="21" fill="#aec0cc">BEFORE  2/3</text>
+<text x="460" y="87" font-size="21" fill="#aec0cc">AFTER  2/3</text>
+<text x="685" y="87" font-size="21" fill="#aec0cc">CHANGE</text>
+<path d="M30 100H870" stroke="#293944"/>
+<text x="30" y="130" font-size="21" fill="#ebf3f7">A</text>
+<text x="236" y="130" font-size="21" fill="#ffad68">FAIL</text>
+<text x="460" y="130" font-size="21" fill="#60f5c5">PASS</text>
+<text x="685" y="130" font-size="21" fill="#60f5c5">Fixed</text>
+<path d="M30 146H870" stroke="#293944"/>
+<text x="30" y="176" font-size="21" fill="#ebf3f7">B</text>
+<text x="236" y="176" font-size="21" fill="#60f5c5">PASS</text>
+<text x="460" y="176" font-size="21" fill="#ffad68">FAIL</text>
+<text x="685" y="176" font-size="21" fill="#ffad68">Regression</text>
+<path d="M30 192H870" stroke="#293944"/>
+<text x="30" y="222" font-size="21" fill="#ebf3f7">C</text>
+<text x="236" y="222" font-size="21" fill="#60f5c5">PASS</text>
+<text x="460" y="222" font-size="21" fill="#60f5c5">PASS</text>
+<text x="685" y="222" font-size="21" fill="#aec0cc">Unchanged</text>
+<text x="30" y="282" font-size="16" fill="#aec0cc">SHA-256   4b357ead96ba700a</text>
+</g></svg>

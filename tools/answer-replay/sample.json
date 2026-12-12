@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "id": "L1",
+      "group": "lockers",
+      "expected": 3
+    },
+    {
+      "id": "L2",
+      "group": "lockers",
+      "expected": 5
+    },
+    {
+      "id": "C1",
+      "group": "counters",
+      "expected": 8
+    },
+    {
+      "id": "C2",
+      "group": "counters",
+      "expected": 0
+    }
+  ],
+  "baseline": [
+    {
+      "id": "L1",
+      "answer": 2
+    },
+    {
+      "id": "L2",
+      "answer": 5
+    },
+    {
+      "id": "C1",
+      "answer": 8
+    },
+    {
+      "id": "C2",
+      "answer": 0
+    }
+  ],
+  "candidate": [
+    {
+      "id": "L1",
+      "answer": 3
+    },
+    {
+      "id": "L2",
+      "answer": 5
+    },
+    {
+      "id": "C1",
+      "answer": 6
+    },
+    {
+      "id": "C2",
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="84" viewBox="0 0 960 84" role="img">
+<title>Jehmni · AI systems, backend engineering and architecture</title>
+<defs><clipPath id="clip"><rect class="reveal" x="238" width="716" height="80"/></clipPath></defs>
+<style>
+text{font:600 24px Consolas,monospace;fill:#edf6fa}
+@keyframes type{0%{width:0}100%{width:716px}}
+@keyframes blink{50%{opacity:.2}}
+@media(prefers-reduced-motion:no-preference){
+.reveal{animation:type 2.2s steps(46) both}.cursor{animation:blink 1.2s steps(1) 3 2.2s}}
+</style>
+<rect width="960" height="84" rx="10" fill="#091217"/>
+<text x="26" y="51" style="fill:#58ffd1">jehmni@dev</text><text x="193" y="51" style="fill:#ffac70">$</text>
+<g clip-path="url(#clip)"><text x="240" y="51">design → implement → test → ship</text><rect class="cursor" x="718" y="29" width="13" height="26" fill="#67fbc6"/></g>
+<path d="M834 42h22l9-15 14 33 11-24 7 6h34" stroke="#5affc9" stroke-width="2.5" fill="none"/>
+</svg>
