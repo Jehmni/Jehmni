@@ -1,4 +1,4 @@
-![Ofonime Akpaiso Eset, AI and Backend Engineering Lead, @Jehmni](assets/ofonime-portrait.png)
+![Ofonime Akpaiso Eset, AI and Backend Engineering Lead, @Jehmni](assets/ofonime.png)
 
 ![Engineering process from design through testing and delivery](assets/intro.svg)
 
