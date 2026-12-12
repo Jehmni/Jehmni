@@ -26,7 +26,7 @@ class OfonimeEset:
 - **Applied AI.** My work spans computer vision for healthcare, language model evaluation for finance and speech recognition on desktop computers.
 - **Research.** I earned an MSc in Artificial Intelligence with Distinction at Manchester Metropolitan University. My research included detecting crop disease from images.
 
-## 02  /  Products I’ve built and led
+## 02  /  Some products I’ve built and led
 
 ![Fertily AI – Fertility intelligence](assets/fertily-ai.svg)
 
